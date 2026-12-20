@@ -492,3 +492,196 @@ nav a:hover {
     margin-top: 10px;
     width: 100%;
 }
+
+
+/* DISEÑO RESPONSIVE PARA TABLETAS   */
+@media screen and (min-width: 768px) {
+    .hero h1 {
+        font-size: 68px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+    .nosotros {
+        padding: 70px 6%;
+    }
+
+    .nosotros h2 {
+        font-size: 44px;
+    }
+
+    .nosotros img {
+        max-width: 700px;
+        height: 400px;
+    }
+    .servicios {
+        padding: 70px 6%;
+    }
+
+    .servicios h2 {
+        font-size: 48px;
+    }
+
+    .contenedor-tarjetas {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .tarjeta {
+        width: calc(50% - 15px);
+        max-width: none;
+    }
+    .contenedor-contacto {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: stretch;
+        gap: 25px;
+    }
+
+    .info-contacto {
+        width: calc(50% - 12.5px);
+    }
+    .footer {
+        padding: 40px;
+    }
+
+}
+
+/* DISEÑO RESPONSIVE PARA ESCRITORIO */
+@media screen and (min-width: 1024px) {
+    .encabezado {
+        padding: 18px 6%;
+    }
+    .logo {
+        font-size: 36px;
+    }
+
+    .icono,
+    #menu {
+        display: none;
+    }
+    nav {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+
+        position: static;
+        width: auto;
+
+        padding: 0;
+        gap: 30px;
+
+        background-color: transparent;
+    }
+
+    nav a {
+        font-size: 16px;
+        gap: 8px;
+    }
+
+    nav a img {
+        width: 22px;
+        height: 22px;
+    }
+
+    nav a:hover {
+        color: #FFFFFF;
+        transform: translateY(-3px);
+    }
+
+    .hero {
+        padding: 60px 8%;
+    }
+
+    .hero h1 {
+        font-size: 85px;
+    }
+
+    .hero p {
+        font-size: 19px;
+    }
+
+    .hero-contenido {
+        max-width: 750px;
+    }
+    .nosotros {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+
+        gap: 50px;
+        padding: 90px 6%;
+        text-align: left;
+    }
+
+    .nosotros-contenido {
+        width: calc(50% - 25px);
+        max-width: 600px;
+    }
+
+    .nosotros h2 {
+        font-size: 48px;
+    }
+
+    .nosotros p {
+        font-size: 17px;
+    }
+
+    .nosotros img {
+        width: calc(50% - 25px);
+        max-width: 650px;
+        height: 420px;
+    }
+    .servicios {
+        padding: 90px 6%;
+    }
+
+    .servicios h2 {
+        font-size: 52px;
+    }
+
+    .contenedor-tarjetas {
+        max-width: 1300px;
+        margin: 0 auto;
+    }
+
+    .tarjeta {
+        width: calc((100% - 60px) / 3);
+    }
+
+    .tarjeta img {
+        height: 250px;
+    }
+
+    .contacto {
+        padding: 80px 6%;
+    }
+
+    .contacto h2 {
+        font-size: 48px;
+    }
+
+    .contenedor-contacto {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .info-contacto {
+        width: calc((100% - 50px) / 3);
+        max-width: none;
+    }
+
+    .footer {
+        padding: 45px 8%;
+    }
+
+    .footer h2 {
+        font-size: 38px;
+    }
+
+}
