@@ -1,6 +1,7 @@
 * {
     box-sizing: border-box;
 }
+
 :root {
     --color-principal: #000000;
     --color-fondo: #110B0A;
@@ -8,6 +9,7 @@
     --color-destacado: #8B6860;
     --color-texto: #C6C5C6;
 }
+
 /* ESTILOS GENERALES DEL CUERPO */
 body {
     margin: 0;
@@ -17,19 +19,23 @@ body {
     background-color: var(--color-fondo);
     color: var(--color-texto);
 }
+
 /* CONFIGURACIÓN DE IMÁGENES */
 img {
     max-width: 100%;
     height: auto;
     display: block;
 }
+
 /* ESTILOS TÍTULOS */
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: 'Bebas Neue', sans-serif;
     font-weight: 400;
     letter-spacing: 2px;
 }
- 
+
 .encabezado {
     background-color: var(--color-principal);
     padding: 15px 25px;
@@ -70,9 +76,10 @@ h1, h2, h3 {
     filter: invert(1);
 }
 
-#menu:focus-visible + .icono {
+#menu:focus-visible+.icono {
     outline: 2px solid var(--color-texto);
 }
+
 nav {
     display: none;
     flex-direction: column;
@@ -109,19 +116,18 @@ nav a:hover {
 }
 
 /* MOSTRAR MENÚ HAMBURGUESA */
-#menu:checked ~ nav {
+#menu:checked~nav {
     display: flex;
 }
+
 /* PORTADA PRINCIPAL */
 
 .hero {
     min-height: 100vh;
     background-image:
-        linear-gradient(
-            to right,
+        linear-gradient(to right,
             rgba(0, 0, 0, 0.90),
-            rgba(0, 0, 0, 0.45)
-        ),
+            rgba(0, 0, 0, 0.45)),
         url("../imagenes/portada/portada.jpg");
 
     background-repeat: no-repeat;
@@ -195,6 +201,7 @@ nav a:hover {
 
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
 }
+
 /* SECCIÓN NOSOTROS */
 
 .nosotros {
@@ -216,18 +223,21 @@ nav a:hover {
     width: 100%;
     max-width: 600px;
 }
+
 .nosotros h2 {
     font-size: 38px;
     color: #FFFFFF;
     margin: 0 0 20px;
     letter-spacing: 2px;
 }
+
 .nosotros p {
     font-size: 16px;
     line-height: 1.8;
     color: var(--color-texto);
     margin-bottom: 20px;
 }
+
 .nosotros img {
     width: 100%;
     max-width: 600px;
@@ -242,9 +252,11 @@ nav a:hover {
 
     transition: transform 0.4s;
 }
+
 .nosotros img:hover {
     transform: scale(1.03);
 }
+
 .nosotros .boton {
     display: inline-block;
 
@@ -281,23 +293,27 @@ nav a:hover {
     padding: 60px 8%;
     text-align: center;
 }
+
 .servicios h2 {
     font-size: 42px;
     color: #FFFFFF;
     margin: 0 0 15px;
     letter-spacing: 2px;
 }
+
 .servicios .subtitulo {
     font-size: 17px;
     color: var(--color-texto);
     margin-bottom: 40px;
 }
+
 .contenedor-tarjetas {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 30px;
 }
+
 .tarjeta {
     background-color: var(--color-secundario);
     width: 100%;
@@ -313,11 +329,13 @@ nav a:hover {
 
     transition: transform 0.3s, box-shadow 0.3s;
 }
+
 .tarjeta img {
     width: 100%;
     height: 220px;
     object-fit: cover;
 }
+
 /* CONTENIDO DE LAS TARJETAS */
 .contenido {
     padding: 25px;
@@ -326,18 +344,21 @@ nav a:hover {
     flex-direction: column;
     flex-grow: 1;
 }
+
 .contenido h3 {
     font-size: 28px;
     color: #FFFFFF;
     margin: 0 0 15px;
     letter-spacing: 2px;
 }
+
 .contenido p {
     font-size: 15px;
     color: var(--color-texto);
     line-height: 1.7;
     margin: 0 0 20px;
 }
+
 .contenido .precio {
     font-size: 22px;
     font-weight: 700;
@@ -349,6 +370,7 @@ nav a:hover {
     border-left: 4px solid var(--color-destacado);
     padding-left: 12px;
 }
+
 .contenido a {
     display: block;
 
@@ -372,6 +394,7 @@ nav a:hover {
     background-color: var(--color-texto);
     color: var(--color-principal);
 }
+
 .tarjeta:hover {
     transform: translateY(-8px);
 
@@ -392,11 +415,13 @@ nav a:hover {
     margin: 0 0 15px;
     letter-spacing: 2px;
 }
+
 .contacto .subtitulo {
     font-size: 17px;
     color: var(--color-texto);
     margin-bottom: 40px;
 }
+
 .contenedor-contacto {
     display: flex;
     flex-direction: column;
@@ -428,17 +453,20 @@ nav a:hover {
 
     transition: transform 0.3s;
 }
+
 .info-contacto img {
     width: 45px;
     height: 45px;
     object-fit: contain;
     filter: invert(1);
 }
+
 .info-contacto p {
     margin: 0;
     font-size: 20px;
     color: #FFFFFF;
 }
+
 .info-contacto a {
     color: var(--color-texto);
     text-decoration: none;
@@ -452,6 +480,7 @@ nav a:hover {
     color: #FFFFFF;
     text-decoration: underline;
 }
+
 .info-contacto:hover {
     transform: translateY(-5px);
 }
@@ -471,17 +500,20 @@ nav a:hover {
     align-items: center;
     gap: 12px;
 }
+
 .footer h2 {
     font-size: 32px;
     color: #FFFFFF;
     letter-spacing: 3px;
     margin: 0;
 }
+
 .footer p {
     font-size: 14px;
     margin: 0;
     line-height: 1.6;
 }
+
 .footer p:last-child {
     font-size: 13px;
     color: var(--color-texto);
@@ -491,6 +523,159 @@ nav a:hover {
     padding-top: 15px;
     margin-top: 10px;
     width: 100%;
+}
+/* RETO 1: PLANES DE MEMBRESÍA */
+.planes {
+    background-color: var(--color-fondo);
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.planes h2 {
+    font-size: 42px;
+    color: #FFFFFF;
+    margin: 0 0 15px;
+}
+
+.planes .subtitulo {
+    font-size: 17px;
+    color: var(--color-texto);
+    margin-bottom: 50px;
+}
+
+.contenedor-planes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+/* TARJETAS DE MEMBRESÍA */
+.plan {
+    background-color: var(--color-principal);
+
+    width: 100%;
+    max-width: 380px;
+
+    padding: 35px 25px;
+
+    border: 2px solid var(--color-secundario);
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    position: relative;
+
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.plan h3 {
+    font-size: 32px;
+    color: #FFFFFF;
+    margin: 0 0 15px;
+}
+
+.precio-plan {
+    font-size: 42px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin: 0 0 25px;
+}
+
+.precio-plan span {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--color-texto);
+}
+
+.plan ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 30px;
+    text-align: left;
+}
+
+.plan li {
+    padding: 12px 0;
+    font-size: 15px;
+    color: var(--color-texto);
+
+    border-bottom: 1px solid var(--color-secundario);
+}
+
+.plan li::before {
+    content: "✓";
+    color: #FFFFFF;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* PLAN PREMIUM DESTACADO */
+.plan.destacado {
+    background-color: var(--color-secundario);
+
+    border: 2px solid var(--color-destacado);
+
+    box-shadow: 0 8px 25px rgba(139, 104, 96, 0.4);
+}
+
+.recomendado {
+    position: absolute;
+
+    top: -16px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background-color: var(--color-destacado);
+    color: #FFFFFF;
+
+    padding: 8px 20px;
+    border-radius: 20px;
+
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+
+    white-space: nowrap;
+}
+
+/* BOTONES DE MEMBRESÍA */
+.boton-plan {
+    display: block;
+
+    background-color: transparent;
+    color: #FFFFFF;
+
+    border: 2px solid var(--color-destacado);
+    border-radius: 8px;
+
+    padding: 14px 20px;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    margin-top: auto;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.destacado .boton-plan {
+    background-color: var(--color-destacado);
+}
+
+.boton-plan:hover {
+    background-color: var(--color-texto);
+    color: var(--color-principal);
+}
+
+.plan:hover {
+    transform: translateY(-8px);
+    border-color: var(--color-destacado);
 }
 
 
@@ -503,6 +688,7 @@ nav a:hover {
     .hero p {
         font-size: 18px;
     }
+
     .nosotros {
         padding: 70px 6%;
     }
@@ -515,6 +701,7 @@ nav a:hover {
         max-width: 700px;
         height: 400px;
     }
+
     .servicios {
         padding: 70px 6%;
     }
@@ -535,6 +722,7 @@ nav a:hover {
         width: calc(50% - 15px);
         max-width: none;
     }
+
     .contenedor-contacto {
         flex-direction: row;
         flex-wrap: wrap;
@@ -546,8 +734,26 @@ nav a:hover {
     .info-contacto {
         width: calc(50% - 12.5px);
     }
+
     .footer {
         padding: 40px;
+    }
+
+    .contenedor-planes {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .plan {
+        width: calc(50% - 15px);
+        max-width: 400px;
+    }
+
+    .planes h2 {
+        font-size: 48px;
     }
 
 }
@@ -557,6 +763,7 @@ nav a:hover {
     .encabezado {
         padding: 18px 6%;
     }
+
     .logo {
         font-size: 36px;
     }
@@ -565,6 +772,7 @@ nav a:hover {
     #menu {
         display: none;
     }
+
     nav {
         display: flex;
         flex-direction: row;
@@ -609,6 +817,7 @@ nav a:hover {
     .hero-contenido {
         max-width: 750px;
     }
+
     .nosotros {
         flex-direction: row;
         justify-content: center;
@@ -637,6 +846,7 @@ nav a:hover {
         max-width: 650px;
         height: 420px;
     }
+
     .servicios {
         padding: 90px 6%;
     }
@@ -683,5 +893,28 @@ nav a:hover {
     .footer h2 {
         font-size: 38px;
     }
+    .planes {
+        padding: 90px 6%;
+    }
 
+    .planes h2 {
+        font-size: 52px;
+    }
+
+    .contenedor-planes {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .plan {
+        width: calc((100% - 60px) / 3);
+    }
+
+    .plan h3 {
+        font-size: 34px;
+    }
+
+    .precio-plan {
+        font-size: 48px;
+    }
 }
