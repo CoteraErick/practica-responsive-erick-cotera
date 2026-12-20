@@ -524,6 +524,7 @@ nav a:hover {
     margin-top: 10px;
     width: 100%;
 }
+
 /* RETO 1: PLANES DE MEMBRESÍA */
 .planes {
     background-color: var(--color-fondo);
@@ -678,6 +679,125 @@ nav a:hover {
     border-color: var(--color-destacado);
 }
 
+/* RETO 2: PREGUNTAS FRECUENTES */
+.preguntas {
+    background-color: var(--color-principal);
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.preguntas h2 {
+    font-size: 42px;
+    color: #FFFFFF;
+    margin: 0 0 15px;
+    letter-spacing: 2px;
+}
+
+.preguntas .subtitulo {
+    font-size: 17px;
+    color: var(--color-texto);
+    margin-bottom: 40px;
+}
+
+.contenedor-preguntas {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    max-width: 900px;
+    margin: 0 auto;
+
+    text-align: left;
+}
+
+/* DISEÑO DE CADA PREGUNTA */
+.pregunta {
+    background-color: var(--color-secundario);
+
+    border: 1px solid var(--color-destacado);
+    border-radius: 12px;
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
+
+    transition: background-color 0.3s;
+}
+
+.pregunta summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+    padding: 20px;
+
+    font-size: 16px;
+    font-weight: 600;
+    color: #FFFFFF;
+
+    list-style: none;
+    cursor: pointer;
+}
+
+.pregunta p {
+    padding: 0 20px 20px;
+    margin: 0;
+
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--color-texto);
+}
+
+.pregunta summary::after {
+    content: "+";
+
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFFFFF;
+
+    flex-shrink: 0;
+}
+
+.pregunta[open] summary::after {
+    content: "−";
+}
+
+/* PREGUNTA ABIERTA */
+.pregunta[open] {
+    background-color: var(--color-fondo);
+
+    border-left: 5px solid var(--color-destacado);
+}
+
+.pregunta:hover {
+    box-shadow: 0 5px 20px rgba(139, 104, 96, 0.4);
+}
+
+.pregunta summary:focus-visible {
+    outline: 2px solid var(--color-texto);
+    outline-offset: 3px;
+}
+
+.pregunta a {
+    display: inline-block;
+
+    margin: 0 20px 20px;
+    padding: 10px 20px;
+
+    background-color: var(--color-destacado);
+    color: #FFFFFF;
+
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.pregunta a:hover {
+    background-color: var(--color-texto);
+    color: var(--color-principal);
+}
+
 
 /* DISEÑO RESPONSIVE PARA TABLETAS   */
 @media screen and (min-width: 768px) {
@@ -756,6 +876,23 @@ nav a:hover {
         font-size: 48px;
     }
 
+    .preguntas {
+        padding: 80px 6%;
+    }
+
+    .preguntas h2 {
+        font-size: 48px;
+    }
+
+    .pregunta summary {
+        font-size: 18px;
+        padding: 22px;
+    }
+
+    .pregunta p {
+        font-size: 16px;
+        padding: 0 22px 22px;
+    }
 }
 
 /* DISEÑO RESPONSIVE PARA ESCRITORIO */
@@ -893,6 +1030,7 @@ nav a:hover {
     .footer h2 {
         font-size: 38px;
     }
+
     .planes {
         padding: 90px 6%;
     }
@@ -916,5 +1054,28 @@ nav a:hover {
 
     .precio-plan {
         font-size: 48px;
+    }
+
+    .preguntas {
+        padding: 90px 8%;
+    }
+
+    .preguntas h2 {
+        font-size: 52px;
+    }
+
+    .contenedor-preguntas {
+        max-width: 1000px;
+        gap: 22px;
+    }
+
+    .pregunta summary {
+        font-size: 19px;
+        padding: 25px;
+    }
+
+    .pregunta p {
+        font-size: 17px;
+        padding: 0 25px 25px;
     }
 }
